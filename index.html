@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laravel NL Discord - Community Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        discord: {
+                            dark: '#1e1f22',
+                            darker: '#111214',
+                            card: '#2b2d31',
+                            hover: '#35373c',
+                            blurple: '#5865f2',
+                            green: '#57f287',
+                            text: '#dbdee1',
+                            muted: '#949ba4',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-discord-darker text-discord-text min-h-screen">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <header class="text-center mb-16">
+            <div class="inline-flex items-center gap-3 mb-6">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <rect width="48" height="48" rx="12" fill="#5865f2"/>
+                    <path d="M34.6 15.8a24.5 24.5 0 00-6.2-1.9 18 18 0 00-.8 1.6 22.7 22.7 0 00-6.8 0 12 12 0 00-.8-1.6 24.4 24.4 0 00-6.2 1.9A25.3 25.3 0 0010 33.2a24.7 24.7 0 007.5 3.8 18 18 0 001.6-2.6 16 16 0 01-2.5-1.2l.6-.5a17.6 17.6 0 0015 0l.6.5a16.2 16.2 0 01-2.5 1.2 18.3 18.3 0 001.6 2.6 24.6 24.6 0 007.5-3.8 25.2 25.2 0 00-4.4-17.4zM19.4 29.8c-1.5 0-2.8-1.4-2.8-3.1s1.2-3.1 2.8-3.1 2.8 1.4 2.8 3.1-1.3 3.1-2.8 3.1zm9.2 0c-1.5 0-2.8-1.4-2.8-3.1s1.2-3.1 2.8-3.1 2.8 1.4 2.8 3.1-1.3 3.1-2.8 3.1z" fill="white"/>
+                </svg>
+                <div class="text-left">
+                    <h1 class="text-3xl sm:text-4xl font-bold text-white">Laravel NL</h1>
+                    <p class="text-discord-blurple font-semibold text-sm tracking-wide uppercase">Discord Community Services</p>
+                </div>
+            </div>
+            <p class="text-discord-muted max-w-2xl mx-auto text-lg">Projects and services built by members of the Laravel NL Discord community.</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+            <a href="https://ploi.io" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Ploi.io</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Deploy your next server in a few clicks.</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Dennissmink
+                </span>
+            </a>
+
+            <a href="https://spectate.net" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Spectate.net</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Monitor websites, APIs and servers in seconds.</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Bjarn
+                </span>
+            </a>
+
+            <a href="https://lettermint.co" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Lettermint.co</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Your EU partner for transactional emails that arrive</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Bjarn & @Bjorn
+                </span>
+            </a>
+
+            <a href="https://chief.app" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Chief.app</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Building, deploying and monitoring. Our tools supporting your applications.</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Alex
+                </span>
+            </a>
+
+            <a href="https://aisk.nl" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Aisk.nl</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Transform Your Website into a Support Hub using AI</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Zander
+                </span>
+            </a>
+
+            <a href="https://vloot.app" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Vloot.app</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Online boekingssoftware voor bootverhuurders.</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @RichardV
+                </span>
+            </a>
+
+            <a href="https://ralphjsmit.com" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Ralphjsmit.com</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Premium Filament Plugins</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @ralphjsmit
+                </span>
+            </a>
+
+            <a href="https://park-r.com" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Park-r.com</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Seamlessly Parking Your way</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Barry
+                </span>
+            </a>
+
+            <a href="https://rewards.flights" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Rewards.flights</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Discover Cheap Tickets Today, Journey Tomorrow</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Bjorn
+                </span>
+            </a>
+
+            <a href="https://museotrack.nl" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Museotrack.nl</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Jouw Nederlandse museumgids</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Bjorn
+                </span>
+            </a>
+
+            <a href="https://tfe.agency" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Tfe.agency</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Driving your marketplace sales across Europe</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Barry
+                </span>
+            </a>
+
+            <a href="https://oms4business.com" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Oms4business.com</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Order Management Software</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Barry
+                </span>
+            </a>
+
+            <a href="https://rankyak.com" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Rankyak.com</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Your AI Agent for SEO Content</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Lars
+                </span>
+            </a>
+
+            <a href="https://ploi.cloud" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Ploi.cloud</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">European Cloud Hosting Refined</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Dennissmink & @Zander
+                </span>
+            </a>
+
+            <a href="https://mijnshift.nl" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">MijnShift.nl</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Gratis bedrijfsroosters maken en organiseren.</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Intel
+                </span>
+            </a>
+
+            <a href="https://larabug.com" target="_blank" rel="noopener noreferrer" class="group block bg-discord-card rounded-xl p-5 hover:bg-discord-hover transition-all duration-200 border border-transparent hover:border-discord-blurple/30">
+                <div class="flex items-start justify-between mb-3">
+                    <h2 class="text-white font-semibold text-lg group-hover:text-discord-blurple transition-colors">Larabug.com</h2>
+                    <svg class="w-4 h-4 text-discord-muted group-hover:text-discord-blurple transition-colors mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </div>
+                <p class="text-discord-muted text-sm leading-relaxed mb-4">Professional error tracking for Laravel applications.</p>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-discord-dark rounded-full px-3 py-1 text-discord-green">
+                    <span class="w-2 h-2 rounded-full bg-discord-green"></span>
+                    @Nathan
+                </span>
+            </a>
+
+        </div>
+
+        <footer class="mt-16 text-center text-discord-muted text-sm">
+            <p>Made with <span class="text-red-400">&hearts;</span> by the Laravel NL Discord community</p>
+        </footer>
+    </div>
+</body>
+</html>
